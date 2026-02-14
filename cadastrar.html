@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcade Atlas | Cadastro</title>
+  <link rel="stylesheet" href="cadastrar.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topo">
+    
+    <div class="brand">
+      <span class="brand__logo">🎮</span>
+      <div>
+        <div class="logo">Arcade Atlas</div>
+        <h1>Cadastro de Video Games</h1>
+      </div>
+    </div>
+
+    <div class="botoes">
+      <a href="./home.html">Início</a>
+      <a href="./produtos.html">Ver Produtos</a>
+    </div>
+
+  </header>
+
+  <!-- FORM -->
+  <main>
+    <div class="form-card">
+      <h2>Novo produto gamer</h2>
+      <p>Preencha os campos para adicionar um produto ao catálogo.</p>
+
+      <form id="formGame">
+        <input type="text" id="name" name="name" placeholder="Nome do game" required>
+        <input type="text" id="genre" name="genre" placeholder="Gênero" required>
+        <input type="text" id="platform" name="platform" placeholder="Plataforma" required>
+        <button type="submit">Salvar produto</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Arcade Atlas © 2026
+  </footer>
+
+  <script src="./cadastrar.js"></script>
+</body>
+</html>

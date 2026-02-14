@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FUNDO */
+body.page-home {
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at top, #180028, #050008 70%);
+  color: white;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+/* LOGO */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand__logo {
+  font-size: 28px;
+}
+
+.brand__eyebrow {
+  font-size: 13px;
+  font-family: 'Orbitron', sans-serif;
+  color: #c77dff;
+}
+
+.brand h1 {
+  font-size: 39px;
+}
+
+/* NAV */
+.site-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* BOTÃO ROXO */
+.botao-form {
+  padding: 14px 20px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #7b2cbf, #c77dff);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 10px rgba(199, 125, 255, 0.3);
+  display: inline-block;
+}
+
+.botao-form:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 10px 30px rgba(199, 125, 255, 0.5);
+}
+
+/* BOTÃO SECUNDÁRIO */
+.pill {
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pill--outline {
+  border: 2px solid #7b2cbf;
+  color: #c77dff;
+}
+
+.pill--outline:hover {
+  background: #7b2cbf;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+/* TEXTO */
+.hero__copy {
+  max-width: 520px;
+}
+
+.tag {
+  color: #c77dff;
+  margin-bottom: 10px;
+}
+
+.hero__copy h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.lead {
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+/* BOTÕES */
+.hero__actions {
+  display: flex;
+  gap: 15px;
+}
+
+.cta--ghost {
+  padding: 14px 20px;
+  border-radius: 30px;
+  border: 2px solid #7b2cbf;
+  text-decoration: none;
+  color: #c77dff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cta--ghost:hover {
+  background: #7b2cbf;
+  color: white;
+}
+
+/* QUADRADO ROXO */
+.hero__art {
+  width: 350px;
+  height: 350px;
+  border-radius: 30px;
+  background: radial-gradient(circle, #7b2cbf, #240046);
+  box-shadow: 0 0 80px rgba(123, 44, 191, 0.6);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* IMAGEM EM CIMA DO QUADRADO */
+.img-controle {
+  width: 270px;
+  position: relative;
+  top: -20px;
+  border-radius: 0.9rem;
+}
+
+/* FOOTER */
+.site-footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: -30px;
+  color: #aaa;
+}
